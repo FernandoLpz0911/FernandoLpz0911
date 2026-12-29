@@ -1,15 +1,23 @@
-# Hello, I'm Fernando Lopez
+# Fernando Lopez
 
-**Undergraduate Research Assistant @ UIC | Software Engineer**
+**Open to 2027 new-grad software roles in Chicago.** I finish my B.S. in Computer Science at the
+University of Illinois Chicago in May 2027.
 
-I'm a CS Undergrad and am very well familiar with everything I touch. I enjoy what I do and put my pride in everything I do, including eating ramen noodles because I love noodles a ton. It's great.
+- **I work with:** Python, TypeScript, Flutter/Dart and Swift, with FastAPI, React, Firebase,
+  PostgreSQL and Docker.
+- **Now:** I build software for medical research as an undergraduate research assistant in the
+  Sanchez Research Lab at UIC.
+- **Also:** I mentor students through Women in Computer Science as they build and deploy their
+  first websites and apps.
 
----
+### Projects to look at first
 
-### What I'm Working On
-- **Sanchez Research Lab**: I'm currently a research assistant for Professor Benjamin Sanchez, developing the software for his mission of medical research. Right now the main project is the Voxylex Infrastructure in which I add features, create automated test cases, implement design patterns, and much more. I also created wrapper files for it like error logging that executes cloud commands. Cool stuff
-- **Mentorship**: I help mentor students through the Women in Computer Science program, teaching them how to build and deploy their own websites and their own personal projects. One of them is building a website for a client as a software engineer, and another is developing a mobile application using Flutter for personal use. I enjoy pushing their knowledge and helping them learn a ridiculous amount for their current status within UIC.
+| Project | What it does |
+|---|---|
+| [Chicago 311 Response Times](https://github.com/FernandoLpz0911/chicago-311-response-times) | Loads about 7.5 million city service requests into PostgreSQL and measures how long people wait, with tests that catch changes in the city's live API |
+| [LotTrail](https://github.com/FernandoLpz0911/LotTrail) | Turns a factory's mismatched shift spreadsheets into one history per lot, so a buyer's complaint can be answered from the records |
+| [StudyEngine](https://github.com/FernandoLpz0911/StudyEngine) | Decides what to study next using spaced repetition and a map of which topics depend on which |
+| [RepIQ](https://github.com/FernandoLpz0911/Workout-XGBoost-Model) | Offline Flutter workout tracker that recommends the next session's weight and reps |
+| [Prophet Hacks 2026](https://github.com/FernandoLpz0911/NailongUIC-ProphetHacks) | Prediction-market trading agent with fixed risk limits, built with a team of four |
 
-
-### Socials
-*    [LinkedIn](https://www.linkedin.com/in/fernando-lopez-dev/)   [Portfolio](https://fernandolpz.dev)   [Email](mailto:flope8@uic.edu)
+[Portfolio](https://fernandolpz.dev) · [LinkedIn](https://www.linkedin.com/in/fernando-lopez-dev/) · [Email](mailto:flope8@uic.edu)
