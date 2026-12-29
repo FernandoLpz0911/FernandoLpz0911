@@ -1,23 +1,25 @@
-# Fernando Lopez
+# Hello, I'm Fernando Lopez
 
-**Open to 2027 new-grad software roles in Chicago.** I finish my B.S. in Computer Science at the
-University of Illinois Chicago in May 2027.
+I'm a computer science undergrad at the University of Illinois Chicago and I graduate in May 2027. I'm looking for a new-grad software role in Chicago.
 
-- **I work with:** Python, TypeScript, Flutter/Dart and Swift, with FastAPI, React, Firebase,
-  PostgreSQL and Docker.
-- **Now:** I build software for medical research as an undergraduate research assistant in the
-  Sanchez Research Lab at UIC.
-- **Also:** I mentor students through Women in Computer Science as they build and deploy their
-  first websites and apps.
+I enjoy what I do and put my pride in everything I do, including eating ramen noodles, because I love noodles a ton. It's great.
 
-### Projects to look at first
+### What I'm working on
 
-| Project | What it does |
-|---|---|
-| [Chicago 311 Response Times](https://github.com/FernandoLpz0911/chicago-311-response-times) | Loads about 7.5 million city service requests into PostgreSQL and measures how long people wait, with tests that catch changes in the city's live API |
-| [LotTrail](https://github.com/FernandoLpz0911/LotTrail) | Turns a factory's mismatched shift spreadsheets into one history per lot, so a buyer's complaint can be answered from the records |
-| [StudyEngine](https://github.com/FernandoLpz0911/StudyEngine) | Decides what to study next using spaced repetition and a map of which topics depend on which |
-| [RepIQ](https://github.com/FernandoLpz0911/Workout-XGBoost-Model) | Offline Flutter workout tracker that recommends the next session's weight and reps |
-| [Prophet Hacks 2026](https://github.com/FernandoLpz0911/NailongUIC-ProphetHacks) | Prediction-market trading agent with fixed risk limits, built with a team of four |
+I'm a research assistant for Professor Benjamin Sanchez, developing the software for his mission of medical research. Right now the main project is the Voxylex Infrastructure, where I add features, create automated test cases, implement design patterns, and much more. I also created wrapper files for it, like error logging that executes cloud commands. Cool stuff.
 
-[Portfolio](https://fernandolpz.dev) · [LinkedIn](https://www.linkedin.com/in/fernando-lopez-dev/) · [Email](mailto:flope8@uic.edu)
+I also mentor students through the Women in Computer Science program, teaching them how to build and deploy their own websites and personal projects. One of them is building a website for a client, and another is making a mobile app in Flutter for personal use. I enjoy helping them learn a ridiculous amount.
+
+### Projects
+
+- [Chicago 311 Response Times](https://github.com/FernandoLpz0911/chicago-311-response-times): I loaded about 7.5 million city service requests into PostgreSQL to see how long people actually wait.
+- [LotTrail](https://github.com/FernandoLpz0911/LotTrail): takes a factory's messy shift spreadsheets and puts together one history per lot, so you can look up what happened when a buyer complains.
+- [StudyEngine](https://github.com/FernandoLpz0911/StudyEngine): picks what I should study next, using spaced repetition and which topics build on each other.
+- [RepIQ](https://github.com/FernandoLpz0911/Workout-XGBoost-Model): a workout tracker in Flutter that works offline and suggests the weight and reps for your next session.
+- [Prophet Hacks 2026](https://github.com/FernandoLpz0911/NailongUIC-ProphetHacks): a trading agent for prediction markets that I built with a team of four.
+
+I mostly use Python, TypeScript, Flutter and Swift, along with FastAPI, React, Firebase, PostgreSQL and Docker.
+
+### Find me
+
+[LinkedIn](https://www.linkedin.com/in/fernando-lopez-dev/), [my website](https://fernandolpz.dev), or [email](mailto:flope8@uic.edu)
