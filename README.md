@@ -1,6 +1,6 @@
 # Hello, I'm Fernando Lopez
 
-I'm a computer science undergrad at the University of Illinois Chicago and I graduate in May 2027. I'm looking for a new-grad software role in Chicago.
+I'm a computer science undergrad at the University of Illinois Chicago and I graduate in June 2027. I'm looking for a new-grad software role in Chicago.
 
 I enjoy what I do and put my pride in everything I do, including eating ramen noodles, because I love noodles a ton. It's great.
 
@@ -22,4 +22,4 @@ I mostly use Python, TypeScript, Flutter and Swift, along with FastAPI, React, F
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/fernando-lopez-dev/), [my website](https://fernandolpz.dev), or [email](mailto:flope8@uic.edu)
+[LinkedIn](https://www.linkedin.com/in/fernando-lopez-dev/), [my website](https://fernandolpz.dev), or [email](mailto:fernandolpz0911.business@gmail.com)
